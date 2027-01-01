@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biali Sport — онлайн дүкен</title>
+<meta name="claude:search" content="Biali Sport спорт дүкенінің онлайн каталогы. Тауарды санат бойынша таңдап, себетке салып, WhatsApp арқылы тапсырыс беруге болады.">
+<style>
+:root{--bg:#f4f5f1;--card:#fff;--ink:#12161c;--mut:#646c76;--acc:#d7fb3c;--line:#e2e4de}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.w{max-width:1040px;margin:auto;padding:0 14px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:#0c1016;color:#fff;position:relative;overflow:hidden;padding:12px 0 24px}
+header::before{content:"";position:absolute;inset:0;background:radial-gradient(420px 320px at 88% 28%,#d7fb3c38,transparent 70%),radial-gradient(360px 300px at 0 100%,#1d4ed855,transparent 70%),repeating-linear-gradient(115deg,transparent 0 38px,#ffffff08 38px 40px)}
+header .w{position:relative}.top{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:900;font-size:22px;font-style:italic;letter-spacing:-.5px}.logo span{color:#0c1016;background:var(--acc);padding:1px 8px;margin-left:4px;border-radius:5px;display:inline-block;transform:skewX(-8deg)}
+.cartbtn{background:var(--acc);color:#12161c;border:0;border-radius:99px;padding:9px 16px;font-weight:700}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:6px;margin-top:24px}
+h1{font-size:clamp(32px,8.6vw,68px);line-height:.98;margin:0;font-weight:900;font-style:italic;text-transform:uppercase;letter-spacing:-1px}
+h1 span{display:block}h1 .hl{color:var(--acc)}
+.art{width:100%;max-width:330px;justify-self:end;animation:bob 5s ease-in-out infinite}@keyframes bob{50%{transform:translateY(-10px)}}
+.sub{color:#b9c2cf;margin:16px 0;max-width:520px;font-size:15px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}.cta a{flex:1 1 140px;max-width:240px;text-align:center;text-decoration:none;font-weight:800;border-radius:14px;padding:13px 6px;font-size:15px;white-space:nowrap;border:1px solid #fff3;color:#fff;transition:transform .15s}
+.cta a.main{background:var(--acc);border-color:var(--acc);color:#0c1016;box-shadow:0 8px 24px #d7fb3c40}.cta a:active{transform:scale(.96)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+.stats div{background:#ffffff0f;border:1px solid #ffffff1a;border-radius:14px;padding:10px 6px;text-align:center}.stats b{display:block;font-size:21px;color:var(--acc);font-style:italic}.stats small{color:#b9c2cf;font-size:12px}
+</style>
+<header><div class="w"><div class="top"><div class="logo">BIALI <span>SPORT</span></div><button id="lang" style="margin-left:auto;margin-right:8px;background:none;border:1px solid #fff5;color:#fff;border-radius:99px;padding:8px 13px">Рус</button><button class="cartbtn" id="open">Себет · <b id="count">0</b></button></div>
+<div class="hero"><h1><span>Ойынға</span><span class="hl">дайын</span><span>бол!</span></h1>
+<svg class="art" viewBox="0 0 220 240" aria-hidden="true"><circle cx="112" cy="112" r="98" fill="none" stroke="#d7fb3c" stroke-opacity=".35" stroke-width="2" stroke-dasharray="5 9"/>
+<g transform="rotate(8 112 115)"><path d="M82 40Q112 58 142 40L178 54L204 104L172 118L160 98L162 196Q112 206 62 196L64 98L52 118L20 104L46 54Z" fill="#d7fb3c"/><path d="M82 40Q112 58 142 40Q138 66 112 66Q86 66 82 40Z" fill="#0c1016"/><path d="M64 98L62 196L80 199L82 92ZM160 98L162 196L144 199L142 92Z" fill="#0c1016" fill-opacity=".85"/><text x="112" y="150" text-anchor="middle" font-family="system-ui,sans-serif" font-size="62" font-weight="900" font-style="italic" fill="#0c1016">10</text></g>
+<g transform="translate(52 196)"><circle r="32" fill="#fff"/><path d="M0-12L11-4L7 10H-7L-11-4Z" fill="#0c1016"/><path d="M0-12V-30M11-4L28-10M7 10L18 26M-7 10L-18 26M-11-4L-28-10" stroke="#0c1016" stroke-width="3"/></g></svg></div>
+<p class="sub">Киім, аяқ киім, инвентарь, жекпе-жек экипировкасы және марапат өнімдері — бәрі Қызылордада.</p>
+<div class="cta"><a class="main" href="#q">Тауарларды көру</a><a href="#studio">Форма жасау →</a></div>
+<div class="stats"><div><b>3</b><small>филиал</small></div><div><b>★ 4,9</b><small>2ГИС рейтингі</small></div><div><b>20+</b><small>форма түсі</small></div></div>
+</div></header>
+<style>
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
+#q{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+#cats{display:flex;gap:8px;overflow-x:auto;padding-top:8px}
+#cats button{white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:7px 14px}
+#cats button.on{background:var(--ink);color:#fff}
+.note{font-size:13px;color:var(--mut);margin:4px 0 10px}
+#grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));padding-bottom:30px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:7px}
+.pic{aspect-ratio:1;border-radius:10px;background:#eceee8;display:grid;place-items:center;font-size:56px}
+.p h3{margin:0;font-size:15px;flex:1}.price{font-weight:800;font-size:18px}
+.p select,.add{width:100%;border-radius:10px;padding:8px;border:1px solid var(--line);background:#fff}
+.add{background:var(--ink);color:#fff;border:0}
+</style>
+<main class="w"><div class="bar"><input id="q" placeholder="Тауар іздеу…" aria-label="Тауар іздеу"><div id="cats"></div></div>
+<div class="note">Тауарлар мен бағалар — үлгі ретінде қойылған.</div><div id="grid"></div></main>
+<style>
+#studio{padding-bottom:30px}#studio h2{margin:12px 0 10px;font-size:26px;font-weight:900}
+.st{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:start}
+.stage{position:relative;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);perspective:1200px;padding:8px 8px 52px}
+#cv{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain}#cv.flip{animation:flip .55s ease}#cv.pop{animation:pop .35s ease}@keyframes flip{from{transform:rotateY(-90deg)}}@keyframes pop{50%{transform:scale(1.025)}}
+.float{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.float button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 18px}.float button.on{background:var(--ink);color:#fff}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:12px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.tabs button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 13px;transition:.2s}
+.tabs button.on{background:var(--ink);color:var(--acc)}.nav{flex-wrap:nowrap}.nav button{flex:1;padding:8px 2px!important;font-size:14px}
+.sw button{width:34px;height:34px;padding:0;border-radius:50%;border:2px solid var(--line)}.sw button.on{outline:3px solid var(--ink);transform:scale(1.1)}
+.pane{animation:rise .3s ease}.panel input:not([type=range]):not([type=color]),.panel select{width:100%;padding:11px;margin-bottom:8px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.lbl{font-size:13px;color:var(--mut);margin:6px 0}
+.send,.add{transition:transform .15s}.send:active,.add:active,.tabs button:active{transform:scale(.94)}
+.p{animation:rise .45s ease both}@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+#snap{width:100%;border-radius:12px;margin-top:8px}
+</style>
+<section class="w" id="studio"><h2>Форма конструкторы</h2><div class="st">
+<div class="stage"><canvas id="cv" width="900" height="1500" aria-label="Форманың көрінісі"></canvas><div class="float"><button class="on" data-rot="0">Алды</button><button data-rot="1">Арты</button></div></div>
+<div class="panel"><div class="tabs nav" id="nav"><button class="on" data-v="0">Дизайн</button><button data-v="1">Логотип</button><button data-v="2">Жазу</button><button data-v="3">Тапсырыс</button></div>
+<div class="pane"><div class="tabs" id="kit"><button class="on" data-v="set">Футболка + шорты</button><button data-v="shirt">Тек футболка</button></div>
+<div class="tabs" id="neck"><button class="on" data-v="polo">Жағалы</button><button data-v="round">Жағасыз</button></div><div class="tabs" id="des"></div><div id="own" hidden><div class="lbl">Неше түс?</div><div class="tabs" id="num"><button data-v="2">2 түс</button><button class="on" data-v="3">3 түс</button></div>
+<div class="lbl">Өрнек</div><div class="tabs" id="pat"><button class="on" data-v="v">Тік</button><button data-v="h">Көлденең</button><button data-v="d">Қиғаш</button><button data-v="wave">Толқын</button><button data-v="block">Блоктар</button><button data-v="grad">Градиент</button></div>
+<div class="lbl">Жолақ саны</div><input type="range" id="scount" min="1" max="12" value="5" style="width:100%"><div class="lbl">Жолақ ені</div><input type="range" id="swidth" min="6" max="60" value="24" style="width:100%"></div><div class="lbl">Негізгі түс</div><div class="tabs sw" id="c1"></div><div class="lbl">Қосымша түс (жең, жолақ)</div><div class="tabs sw" id="c2"></div><div id="third" hidden><div class="lbl">Үшінші түс</div><div class="tabs sw" id="c4"></div></div><div id="shbox"><div class="lbl">Шорты түсі</div><div class="tabs sw" id="c3"></div></div></div>
+<div class="pane" hidden><input type="file" id="logo" accept="image/*" aria-label="Логотип жүктеу"><div class="lbl">Орны</div><div class="tabs" id="place"><button class="on" data-v="right">Кеуде, жүрек тұсы</button><button data-v="mid">Ортасы</button><button data-v="left">Кеуде, оң жақ</button></div><div class="lbl">Өлшемі</div><input type="range" id="lsize" min="50" max="220" value="90" style="width:100%"></div>
+<div class="pane" hidden><input id="ftext" maxlength="18" placeholder="Алдындағы жазу (команда аты)"><input id="bname" maxlength="12" placeholder="Артындағы есім"><input id="bnum" maxlength="2" inputmode="numeric" placeholder="Нөмірі"><div class="lbl">Жазуды саусақпен сүйреп немесе киімнің кез келген жерін басып қойыңыз.</div><div class="tabs"><button id="done">✓ Орнында қалсын</button><button id="reset">↺ Бастапқы орынға</button></div><div class="lbl">Жазу түсі</div><div class="tabs sw" id="tc"></div></div>
+<div class="pane" hidden><select id="tsize" aria-label="Өлшем"><option>S</option><option selected>M</option><option>L</option><option>XL</option><option>XXL</option></select><input id="tqty" type="number" min="1" value="1" aria-label="Саны">
+<div class="lbl">Бұл — шамамен көрініс, бағасын дүкен айтады. Логотип файлын WhatsApp-та қоса жіберіңіз.</div>
+<a class="send" id="swa" target="_blank" rel="noopener">WhatsApp арқылы тапсырыс</a><button class="send" id="scopy" style="background:#12161c">Тапсырыс мәтінін көшіру</button><button class="send" id="shot" style="background:#5b6472">Дизайн суретін алу</button><div class="note" id="smsg"></div><img id="snap" alt="Дизайн суреті" hidden></div>
+</div></div></section>
+<style>
+footer{background:var(--ink);color:#b9c0ca;padding:22px 0;font-size:14px}footer b{color:#fff}footer a{color:var(--acc)}.fnav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-bottom:1px solid #fff2;padding-bottom:14px;margin-bottom:6px}.fnav b{width:100%}.fnav button{background:none;border:1px solid #fff4;color:#fff;border-radius:99px;padding:8px 16px}
+</style>
+<footer><div class="w"><nav class="fnav"><b>Компания</b><button data-open="about">Біз туралы</button><button data-open="jobs">Вакансиялар</button></nav><p><a href="https://kaspi.kz/shop/m/BialiSport/products?redirect=listing" target="_blank" rel="noopener">Kaspi Магазиндегі дүкеніміз →</a></p><b>Біздің филиалдар — Қызылорда</b>
+<p><b>ТД Биали</b><br>Есенова көшесі, 2в · 9:00–20:00, демалыссыз<br><a href="https://2gis.kz/kyzylorda/firm/70000001095695728" target="_blank" rel="noopener">2ГИС-те ашу</a></p>
+<p><b>ТД Бірлік</b><br>Қазантаев көшесі, 12 · 9:00–18:30<br><a href="https://2gis.kz/kyzylorda/search/Biali%20sport" target="_blank" rel="noopener">2ГИС-тен табу</a></p>
+<p><b>Әйтеке би</b><br>Әйтеке би көшесі, 40, 1-қабат<br><a href="https://2gis.kz/kyzylorda/search/Biali%20sport" target="_blank" rel="noopener">2ГИС-тен табу</a></p></div></footer>
+<style>
+dialog{border:0;border-radius:18px;padding:16px;width:min(440px,94vw);max-height:90vh}dialog::backdrop{background:#0008}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;border-bottom:1px solid var(--line);padding:8px 0}
+.row small{color:var(--mut);display:block}.q button{width:32px;height:32px;border-radius:8px;border:1px solid var(--line);background:#fff}
+dialog input,dialog textarea{width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:10px}
+.send{display:block;width:100%;text-align:center;background:#1fa855;color:#fff;border:0;border-radius:12px;padding:12px;margin-top:10px;font-weight:700;text-decoration:none}
+.x{float:right;border:0;background:none;font-size:22px}
+</style>
+<dialog id="about"><button class="x" data-close aria-label="Жабу">×</button><h2 style="margin:0 0 8px">Біз туралы</h2>
+<p>Biali Sport — Қызылордадағы спорт тауарлары дүкендерінің желісі. Қалада 3 филиалымыз бар.</p><p><b>Joma Sport ресми дистрибьюторы</b></p><p><b>LLF Qyzylorda ресми серіктесі</b></p><b>Бізде не бар</b><ul><li>Спорт киімі мен аяқ киім</li><li>Спорт инвентары</li><li>Жекпе-жек экипировкасы</li><li>Кубок, медаль және марапат өнімдері</li><li>Футболка мен формаға жазу, логотип басу</li></ul></dialog>
+<dialog id="jobs"><button class="x" data-close aria-label="Жабу">×</button><h2 style="margin:0 0 8px">Вакансиялар</h2><p>Бізбен бірге жұмыс істегіңіз келсе, өзіңіз туралы жазыңыз.</p>
+<input id="jname" placeholder="Атыңыз"><input id="jphone" type="tel" placeholder="Телефоныңыз"><select id="jrole" style="width:100%;margin-top:8px;padding:10px;border-radius:10px"><option value="Сатушы-кеңесші">Сатушы-кеңесші</option><option value="Басу шебері">Басу шебері</option><option value="Дизайнер">Дизайнер</option><option value="Басқа">Басқа</option></select><textarea id="jexp" rows="3" placeholder="Тәжірибеңіз туралы қысқаша"></textarea>
+<a class="send" id="jwa" target="_blank" rel="noopener">WhatsApp арқылы жіберу</a><button class="send" id="jcopy" style="background:#12161c">Мәтінді көшіру</button><div class="note" id="jmsg"></div></dialog>
+<dialog id="dlg"><button class="x" id="close" aria-label="Жабу">×</button><h2 style="margin:0 0 8px">Себет</h2><div id="items"></div>
+<div id="form"><input id="name" placeholder="Атыңыз"><select id="br" aria-label="Филиал" style="width:100%;margin-top:8px;padding:10px;border-radius:10px"><option>ТД Биали (Есенова, 2в)</option><option>ТД Бірлік (Қазантаев, 12)</option><option>Әйтеке би, 40</option></select><textarea id="addr" rows="2" placeholder="Жеткізу мекенжайы немесе «өзім алып кетемін»"></textarea>
+<a class="send" id="wa" target="_blank" rel="noopener">WhatsApp арқылы тапсырыс беру</a><button class="send" id="copy" style="background:#12161c">Тапсырыс мәтінін көшіру</button><div class="note" id="msg"></div></div></dialog>
+<script>
+const RU={"Ойынға":"Будь","дайын":"готов","бол!":"к игре!","Киім, аяқ киім, инвентарь, жекпе-жек экипировкасы және марапат өнімдері — бәрі Қызылордада.":"Одежда, обувь, инвентарь, экипировка для единоборств и наградная продукция — всё в Кызылорде.","Тауарларды көру":"Смотреть товары","Форма жасау →":"Создать форму →","филиал":"филиала","2ГИС рейтингі":"рейтинг в 2ГИС","форма түсі":"цветов формы","LLF Qyzylorda ресми серіктесі":"Официальный партнёр LLF Qyzylorda","Joma Sport ресми дистрибьюторы":"Официальный дистрибьютор Joma Sport","Компания":"Компания","Біз туралы":"О компании","Вакансиялар":"Вакансии","Biali Sport — Қызылордадағы спорт тауарлары дүкендерінің желісі. Қалада 3 филиалымыз бар.":"Biali Sport — сеть магазинов спортивных товаров в Кызылорде. В городе 3 наших филиала.","Бізде не бар":"Что у нас есть","Спорт киімі мен аяқ киім":"Спортивная одежда и обувь","Спорт инвентары":"Спортивный инвентарь","Жекпе-жек экипировкасы":"Экипировка для единоборств","Кубок, медаль және марапат өнімдері":"Кубки, медали и наградная продукция","Футболка мен формаға жазу, логотип басу":"Печать надписей и логотипов на футболках и форме","Бізбен бірге жұмыс істегіңіз келсе, өзіңіз туралы жазыңыз.":"Если хотите работать с нами, напишите о себе.","Телефоныңыз":"Ваш телефон","Сатушы-кеңесші":"Продавец-консультант","Басу шебері":"Мастер печати","Дизайнер":"Дизайнер","Басқа":"Другое","Тәжірибеңіз туралы қысқаша":"Коротко о вашем опыте","WhatsApp арқылы жіберу":"Отправить через WhatsApp","Мәтінді көшіру":"Скопировать текст","Сәлеметсіз бе! Biali Sport, жұмысқа өтініш:":"Здравствуйте! Biali Sport, отклик на вакансию:","Лауазым":"Должность","Тәжірибе":"Опыт","Атыңыз бен телефоныңызды жазыңыз.":"Укажите имя и телефон.","Biali Sport — онлайн дүкен": "Biali Sport — интернет-магазин", "Себет ·": "Корзина ·", "Себет": "Корзина", "Спортқа керектің": "Всё для спорта —", "бәрі — Қызылордада": "в Кызылорде", "👕 Футболкаға өз жазуыңды бастыр →": "👕 Напечатай свою надпись на футболке →", "Киім, аяқ киім, инвентарь, жекпе-жек экипировкасы және марапат өнімдері. 3 филиал · 2ГИС-те ★ 4,9": "Одежда, обувь, инвентарь, экипировка для единоборств и наградная продукция. 3 филиала · ★ 4,9 в 2ГИС", "Тауар іздеу…": "Поиск товара…", "Тауар іздеу": "Поиск товара", "Тауарлар мен бағалар — үлгі ретінде қойылған.": "Товары и цены указаны для примера.", "Ештеңе табылмады": "Ничего не найдено", "Өлшем": "Размер", "Себетке": "В корзину", "Қосылды ✓": "Добавлено ✓", "Барлығы": "Все", "Футбол добы №5": "Футбольный мяч №5", "Бутсы": "Бутсы", "Жүгіру кроссовкасы": "Кроссовки для бега", "Спорт костюмі": "Спортивный костюм", "Спорт футболкасы": "Спортивная футболка", "Гантель 5 кг": "Гантель 5 кг", "Йога кілемшесі": "Коврик для йоги", "Бокс қолғабы": "Боксёрские перчатки", "Баскетбол добы": "Баскетбольный мяч", "Волейбол добы": "Волейбольный мяч", "Теннис ракеткасы (үстел)": "Ракетка для настольного тенниса", "Спорт сөмкесі": "Спортивная сумка", "Кубок": "Кубок", "Медаль": "Медаль", "Кимоно": "Кимоно", "Инвентарь": "Инвентарь", "Аяқ киім": "Обувь", "Киім": "Одежда", "Марапат": "Награды", "Жекпе-жек": "Единоборства", "Форма конструкторы": "Конструктор формы", "Форманың көрінісі": "Вид формы", "Алды": "Спереди", "Арты": "Сзади", "Дизайн": "Дизайн", "Логотип": "Логотип", "Жазу": "Надпись", "Тапсырыс": "Заказ", "Футболка + шорты": "Футболка + шорты", "Тек футболка": "Только футболка", "Жағалы": "С воротником", "Жағасыз": "Без воротника", "Классика": "Классика", "Бір түсті": "Однотонный", "Тік жолақ": "Вертикальные полосы", "Екі бөлік": "Две половины", "🎨 Өз дизайным": "🎨 Свой дизайн", "Неше түс?": "Сколько цветов?", "2 түс": "2 цвета", "3 түс": "3 цвета", "Өрнек": "Узор", "Тік": "Вертикаль", "Көлденең": "Горизонталь", "Қиғаш": "Диагональ", "Толқын": "Волна", "Блоктар": "Блоки", "Градиент": "Градиент", "Жолақ саны": "Количество полос", "Жолақ ені": "Ширина полос", "Негізгі түс": "Основной цвет", "Қосымша түс (жең, жолақ)": "Дополнительный цвет (рукава, полосы)", "Үшінші түс": "Третий цвет", "Шорты түсі": "Цвет шорт", "Логотип жүктеу": "Загрузить логотип", "Орны": "Расположение", "Кеуде, жүрек тұсы": "Грудь, у сердца", "Ортасы": "По центру", "Кеуде, оң жақ": "Грудь, справа", "Өлшемі": "Размер", "Алдындағы жазу (команда аты)": "Надпись спереди (название команды)", "Артындағы есім": "Имя на спине", "Нөмірі": "Номер", "Жазуды саусақпен сүйреп немесе киімнің кез келген жерін басып қойыңыз.": "Перетащите надпись пальцем или нажмите на нужное место формы.", "✓ Орнында қалсын": "✓ Оставить здесь", "↺ Бастапқы орынға": "↺ Вернуть на место", "Жазу түсі": "Цвет надписи", "Саны": "Количество", "Бұл — шамамен көрініс, бағасын дүкен айтады. Логотип файлын WhatsApp-та қоса жіберіңіз.": "Это примерный вид, цену назовёт магазин. Файл логотипа отправьте в WhatsApp вместе с заказом.", "WhatsApp арқылы тапсырыс": "Заказать через WhatsApp", "WhatsApp арқылы тапсырыс беру": "Заказать через WhatsApp", "Тапсырыс мәтінін көшіру": "Скопировать текст заказа", "Дизайн суретін алу": "Получить картинку дизайна", "Дизайн суреті": "Картинка дизайна", "Kaspi Магазиндегі дүкеніміз →": "Наш магазин на Kaspi →", "Біздің филиалдар — Қызылорда": "Наши филиалы — Кызылорда", "ТД Биали": "ТД Биали", "ТД Бірлік": "ТД Бирлик", "Есенова көшесі, 2в · 9:00–20:00, демалыссыз": "ул. Есенова, 2в · 9:00–20:00, без выходных", "Қазантаев көшесі, 12 · 9:00–18:30": "ул. Казантаева, 12 · 9:00–18:30", "Әйтеке би": "Айтеке би", "Әйтеке би көшесі, 40, 1-қабат": "ул. Айтеке би, 40, 1 этаж", "2ГИС-те ашу": "Открыть в 2ГИС", "2ГИС-тен табу": "Найти в 2ГИС", "Жабу": "Закрыть", "Атыңыз": "Ваше имя", "ТД Биали (Есенова, 2в)": "ТД Биали (Есенова, 2в)", "ТД Бірлік (Қазантаев, 12)": "ТД Бирлик (Казантаева, 12)", "Әйтеке би, 40": "Айтеке би, 40", "Жеткізу мекенжайы немесе «өзім алып кетемін»": "Адрес доставки или «самовывоз»", "Себет бос": "Корзина пуста", "Дүкен нөмірі әлі қосылмаған. Әзірге мәтінді көшіріңіз.": "Номер магазина пока не добавлен. Скопируйте текст.", "Көшірілді ✓": "Скопировано ✓", "Суретті сақтау үшін басып тұрыңыз.": "Нажмите и удерживайте картинку, чтобы сохранить.", "Бұл файл ашылмады. PNG немесе JPG таңдаңыз.": "Файл не открылся. Выберите PNG или JPG.", "Өз түсіңіз": "Свой цвет", "Өз түсіңізді таңдау": "Выбрать свой цвет", "Ақ": "Белый", "Қара": "Чёрный", "Қызыл": "Красный", "Көк": "Синий", "Көгілдір": "Голубой", "Жасыл": "Зелёный", "Сары": "Жёлтый", "Лайм": "Лайм", "Сұр": "Серый", "Қою көк": "Тёмно-синий", "Бордо": "Бордовый", "Қызғылт сары": "Оранжевый", "Қызғылт": "Розовый", "Күлгін": "Фиолетовый", "Фирюза": "Бирюзовый", "Қою жасыл": "Тёмно-зелёный", "Алтын": "Золотой", "Күміс": "Серебристый", "Қоңыр": "Коричневый", "Крем": "Кремовый", "Сәлеметсіз бе! Biali Sport, тапсырыс:": "Здравствуйте! Biali Sport, заказ:", "Сәлеметсіз бе! Biali Sport, форма тапсырысы:": "Здравствуйте! Biali Sport, заказ формы:", "Жиынтық": "Комплект", "футболка + шорты": "футболка + шорты", "тек футболка": "только футболка", "Жағасы": "Воротник", "жағалы": "с воротником", "жағасыз": "без воротника", "Түстері": "Цвета", "жолақ саны": "количество полос", "ені": "ширина", "шорты": "шорты", "саны": "количество", "бар": "есть", "файлын қоса жіберемін": "файл отправлю вместе", "жоқ": "нет", "Филиал": "Филиал", "Аты": "Имя", "Мекенжай": "Адрес"};
+let LANG="kk";try{LANG=localStorage.getItem("biali-lang")||"kk"}catch(e){}
+const T=k=>LANG=="ru"&&RU[k]||k;
+const WHATSAPP=""; // дүкен нөмірі: 77XXXXXXXXX
+const P=[
+[1,"Футбол добы №5","Инвентарь",7900,"⚽"],
+[2,"Бутсы","Аяқ киім",18500,"👟",["39","40","41","42","43","44"]],
+[3,"Жүгіру кроссовкасы","Аяқ киім",22900,"👟",["38","39","40","41","42","43","44"]],
+[4,"Спорт костюмі","Киім",19900,"🧥",["S","M","L","XL"]],
+[5,"Спорт футболкасы","Киім",4900,"👕",["S","M","L","XL"]],
+[6,"Гантель 5 кг","Инвентарь",6500,"🏋️"],
+[7,"Йога кілемшесі","Инвентарь",5500,"🧘"],
+[8,"Бокс қолғабы","Жекпе-жек",14500,"🥊",["8 oz","10 oz","12 oz"]],
+[9,"Баскетбол добы","Инвентарь",8900,"🏀"],
+[10,"Волейбол добы","Инвентарь",8500,"🏐"],
+[11,"Теннис ракеткасы (үстел)","Инвентарь",4200,"🏓"],
+[12,"Спорт сөмкесі","Инвентарь",9900,"🎒"],
+[13,"Кубок","Марапат",6900,"🏆"],
+[14,"Медаль","Марапат",900,"🏅"],
+[15,"Кимоно","Жекпе-жек",13900,"🥋",["130","140","150","160","170","180"]]];
+const $=i=>document.getElementById(i),fmt=n=>n.toLocaleString("ru-RU")+" ₸";
+let cat="Барлығы",cart={};
+try{cart=JSON.parse(localStorage.getItem("biali-cart"))||{}}catch(e){}
+function grid(){const q=$("q").value.toLowerCase();
+$("grid").innerHTML=P.filter(p=>(cat=="Барлығы"||p[2]==cat)&&(p[1]+" "+(RU[p[1]]||"")).toLowerCase().includes(q)).map(([id,n,c,pr,ic,s])=>`<div class="p"><div class="pic">${ic}</div><h3>${n}</h3><div class="price">${fmt(pr)}</div>${s?`<select id="s${id}" aria-label="Өлшем"><option value="">Өлшем</option>${s.map(x=>`<option>${x}</option>`).join("")}</select>`:""}<button class="add" data-id="${id}">Себетке</button></div>`).join("")||"<p>Ештеңе табылмады</p>"}
+function cats(){$("cats").innerHTML=["Барлығы",...new Set(P.map(p=>p[2]))].map(c=>`<button data-c="${c}" class="${c==cat?"on":""}">${c}</button>`).join("")}
+function lines(){return Object.entries(cart).map(([k,q])=>{const[id,s]=k.split("|"),p=P.find(p=>p[0]==id);return p&&{k,q,s,n:p[1],sum:p[3]*q}}).filter(Boolean)}
+function text(){const l=lines();return T("Сәлеметсіз бе! Biali Sport, тапсырыс:")+"\n"+l.map((x,i)=>`${i+1}) ${T(x.n)}${x.s?" ("+x.s+")":""} × ${x.q} = ${fmt(x.sum)}`).join("\n")+`\n${T("Барлығы")=="Все"?"Итого":"Барлығы"}: ${fmt(l.reduce((a,x)=>a+x.sum,0))}\n${T("Филиал")}: ${$("br").value}\n${T("Аты")}: ${$("name").value}\n${T("Мекенжай")}: ${$("addr").value}`}
+function link(){WHATSAPP?$("wa").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text())}`:$("wa").removeAttribute("href")}
+function draw(){const l=lines();$("count").textContent=l.reduce((a,x)=>a+x.q,0);
+$("items").innerHTML=l.length?l.map(x=>`<div class="row"><div>${x.n}<small>${x.s||""} ${fmt(x.sum)}</small></div><div class="q"><button data-k="${x.k}" data-d="-1">−</button> ${x.q} <button data-k="${x.k}" data-d="1">+</button></div></div>`).join("")+`<div class="row"><b>Барлығы</b><b>${fmt(l.reduce((a,x)=>a+x.sum,0))}</b></div>`:"<p>Себет бос</p>";
+$("form").hidden=!l.length;link();try{localStorage.setItem("biali-cart",JSON.stringify(cart))}catch(e){}}
+$("cats").onclick=e=>{if(e.target.tagName=="BUTTON"){cat=e.target.dataset.c;cats();grid()}};
+$("q").oninput=grid;
+$("grid").onclick=e=>{const id=e.target.dataset.id;if(!id)return;const s=$("s"+id);if(s&&!s.value){s.focus();s.style.borderColor="#d33";return}const k=id+"|"+(s?s.value:"");cart[k]=(cart[k]||0)+1;draw();e.target.textContent="Қосылды ✓";setTimeout(()=>e.target.textContent="Себетке",900)};
+$("items").onclick=e=>{const{k,d}=e.target.dataset;if(!k)return;cart[k]+=+d;if(cart[k]<1)delete cart[k];draw()};
+$("open").onclick=()=>$("dlg").showModal();$("close").onclick=()=>$("dlg").close();
+$("br").onchange=$("name").oninput=$("addr").oninput=link;
+$("wa").onclick=()=>{if(!WHATSAPP)$("msg").textContent="Дүкен нөмірі әлі қосылмаған. Әзірге мәтінді көшіріңіз."};
+$("copy").onclick=()=>navigator.clipboard.writeText(text()).then(()=>$("msg").textContent="Көшірілді ✓").catch(()=>$("msg").textContent=text());
+for(const b of document.querySelectorAll("#pat button,#place button"))b.dataset.label=b.textContent;
+cats();grid();draw();
+function studio(){
+const cv=$("cv");
+const COL={"Ақ":"#f7f7f5","Қара":"#17191f","Қызыл":"#d62c2c","Көк":"#1d4ed8","Көгілдір":"#38bdf8","Жасыл":"#15874a","Сары":"#f6c418","Лайм":"#c8f230","Сұр":"#8b929c","Қою көк":"#14235c","Бордо":"#7a1230","Қызғылт сары":"#f97316","Қызғылт":"#ec4899","Күлгін":"#7c3aed","Фирюза":"#0fb5a8","Қою жасыл":"#0b4a32","Алтын":"#c9a227","Күміс":"#c3c8d0","Қоңыр":"#6b4226","Крем":"#efe3c2"};
+const DES={classic:"Классика",solid:"Бір түсті",v:"Тік жолақ",h:"Көлденең",half:"Екі бөлік",sash:"Қиғаш",custom:"🎨 Өз дизайным"};
+const S={kit:"set",num:"3",pat:"v",c4:"Қызыл",neck:"polo",des:"classic",c1:"Көк",c2:"Ақ",c3:"Көк",tc:"Ақ",place:"right"};let img=null;
+const g=cv.getContext("2d");let back=0;
+const P=d=>new Path2D(d);
+const shirt=P("M232 44 C200 58 175 66 158 76 C122 96 112 130 102 180 L78 268 Q116 288 160 292 L185 232 C196 320 192 440 176 548 Q300 578 424 548 C408 440 404 320 415 232 L440 292 Q484 288 522 268 L498 180 C488 130 478 96 442 76 C425 66 400 58 368 44 Q300 66 232 44 Z");
+const shorts=P("M188 630 Q300 648 412 630 C428 720 448 830 462 935 Q396 958 322 950 L300 790 L278 950 Q204 958 138 935 C152 830 172 720 188 630 Z");
+const mirror=f=>{f();g.save();g.translate(600,0);g.scale(-1,1);f();g.restore()};
+function fill(d,c){g.fillStyle=c;g.fill(P(d))}
+function line(d,c,w){g.strokeStyle=c;g.lineWidth=w;g.lineCap="round";g.stroke(P(d))}
+function soft(x,y,rx,ry,rot,c){g.save();g.translate(x,y);g.rotate(rot);g.scale(rx,ry);const q=g.createRadialGradient(0,0,0,0,0,1);q.addColorStop(0,c);q.addColorStop(1,c.slice(0,7)+"00");g.fillStyle=q;g.beginPath();g.arc(0,0,1,0,7);g.fill();g.restore()}
+const dk=a=>"#000000"+a,lt=a=>"#ffffff"+a;
+let weave;function fabric(){if(!weave){const c=document.createElement("canvas");c.width=c.height=4;const x=c.getContext("2d");x.fillStyle="#0000000d";x.fillRect(0,0,2,2);x.fillStyle="#ffffff0d";x.fillRect(2,2,2,2);weave=g.createPattern(c,"repeat")}g.fillStyle=weave;g.fillRect(0,0,600,1000)}
+function own(){const cs=[COL[S.c2]];if(S.num=="3")cs.push(COL[S.c4]);const n=+$("scount").value,w=+$("swidth").value,p=S.pat,at=i=>cs[i%cs.length];
+if(p=="grad"){const q=g.createLinearGradient(0,60,0,580),all=[COL[S.c1],...cs];all.forEach((c,i)=>q.addColorStop(i/(all.length-1),c));g.fillStyle=q;g.fillRect(0,0,600,620);return}
+if(p=="block"){const all=[COL[S.c1],...cs],m=n+1,h=580/m;for(let i=0;i<m;i++){g.fillStyle=all[i%all.length];g.fillRect(0,40+i*h,600,h+1)}return}
+g.save();if(p=="d"){g.translate(300,310);g.rotate(-Math.PI/4);g.translate(-300,-310)}
+for(let i=0;i<n;i++){g.fillStyle=g.strokeStyle=at(i);
+if(p=="v"||p=="d")g.fillRect(150+(i+.5)*300/n-w/2,-200,w,1100);
+else if(p=="h")g.fillRect(-100,80+(i+.5)*470/n-w/2,800,w);
+else{const y=80+(i+.5)*470/n;g.lineWidth=w;g.beginPath();for(let x=60;x<=540;x+=8)g.lineTo(x,y+14*Math.sin(x/34));g.stroke()}}
+g.restore()}
+const HOME={logo:[360,185],ftext:[300,350],bname:[300,175],bnum:[300,345],snum:[376,900]},POS={},BOX={};let act=null,ui=true;
+for(const k in HOME)POS[k]=[...HOME[k]];
+const put=(k,t,size,max)=>{if(!t)return;const[x,y]=POS[k];label(t,x,y,size,max);const w=Math.min(g.measureText(t).width,max);BOX[k]=[x-w/2-8,y-size*.82,w+16,size]};
+function cursor(){for(const k in BOX){if(k!=act||!ui)continue;const[x,y,w,h]=BOX[k];g.save();g.setTransform(1.5,0,0,1.5,0,0);g.setLineDash([7,5]);g.lineWidth=3.5;g.strokeStyle="#000a";g.strokeRect(x,y,w,h);g.lineDashOffset=6;g.strokeStyle="#fff";g.strokeRect(x,y,w,h);g.fillStyle="#d7fb3c";g.beginPath();g.arc(x+w,y+h,8,0,7);g.fill();g.restore()}}
+function label(t,x,y,size,max){g.font=`900 ${size}px system-ui,sans-serif`;g.textAlign="center";g.fillStyle=COL[S.tc];g.fillText(t,x,y,max)}
+function paint(){for(const k in BOX)delete BOX[k];g.setTransform(1.5,0,0,1.5,0,0);g.clearRect(0,0,600,1000);const a=COL[S.c1],b=COL[S.c2],d=S.des;
+g.save();g.shadowColor="#0003";g.shadowBlur=26;g.shadowOffsetY=12;g.fillStyle=a;g.fill(shirt);if(S.kit=="set"){g.fillStyle=COL[S.c3];g.fill(shorts)}g.restore();
+g.save();g.clip(shirt);g.fillStyle=b;
+if(d=="v")for(let x=138;x<480;x+=72)g.fillRect(x,0,28,600);
+if(d=="h"){g.fillRect(0,250,600,54);g.fillRect(0,318,600,14)}
+if(d=="half")g.fillRect(300,0,300,600);
+if(d=="sash")fill("M185 60 L255 60 L430 560 L340 560 Z",b);
+if(d=="custom")own();
+if(d=="classic")mirror(()=>fill("M415 232 C396 300 384 420 398 570 L440 560 C420 440 412 320 425 235 Z",b));
+mirror(()=>{soft(190,330,28,170,.04,dk("55"));soft(178,225,60,14,.6,dk("3a"));soft(205,300,75,9,.45,dk("30"));soft(212,470,80,11,-.35,dk("28"));soft(140,190,26,105,.3,lt("30"));soft(100,250,34,70,.25,dk("3c"));soft(235,150,60,80,.3,lt("22"))});
+soft(262,330,26,190,.05,lt("1c"));soft(350,440,16,130,-.1,dk("18"));soft(300,535,130,20,0,dk("2c"));soft(300,80,90,26,0,dk("30"));fabric();
+mirror(()=>{line("M386 58 C424 108 422 170 415 232",b,5);line("M386 58 C424 108 422 170 415 232",dk("30"),1);line("M415 232 L440 292",dk("40"),2)});
+mirror(()=>{fill("M524 252 L436 274 L442 300 L530 272 Z",b);line("M524 257 L439 280",a,2.5);line("M524 251 L436 273",dk("30"),1.5)});
+line("M178 538 Q300 567 422 538",dk("28"),1.5);
+if(!back){if(img){const w=+$("lsize").value,h=w*img.height/img.width,[x,y]=POS.logo;g.drawImage(img,x-w/2,y-h/2,w,h);BOX.logo=[x-w/2-6,y-h/2-6,w+12,h+12]}put("ftext",$("ftext").value.toUpperCase(),46,200)}
+else{put("bname",$("bname").value.toUpperCase(),44,190);put("bnum",$("bnum").value,170,190)}
+g.restore();g.strokeStyle=dk("38");g.lineWidth=1.2;g.stroke(shirt);
+if(S.neck=="round"){if(!back){fill("M236 45 Q300 22 364 45 Q354 92 300 94 Q246 92 236 45 Z","#1b1f27");fill("M240 48 Q300 34 360 48 Q300 70 240 48 Z",a);
+line("M237 45 Q246 93 300 95 Q354 93 363 45",b,11);line("M241 47 Q251 87 300 89 Q349 87 359 47",dk("30"),1.5)}
+else{line("M236 47 Q300 70 364 47",b,10);line("M238 53 Q300 75 362 53",dk("30"),1.5)}}
+else if(!back){fill("M236 45 Q300 22 364 45 L300 118 Z","#1b1f27");fill("M240 48 Q300 34 360 48 Q300 70 240 48 Z",a);
+mirror(()=>{line("M362 52 L301 119",b,13);line("M358 50 L298 116",a,2);g.save();g.shadowColor="#0005";g.shadowBlur=9;g.shadowOffsetY=4;fill("M232 42 L214 82 Q236 100 268 98 L288 108 Q262 78 250 38 Z",b);g.restore();line("M219 80 Q240 93 268 92",a,2.5);line("M232 42 L214 82 Q236 100 268 98 L288 108",dk("28"),1)})}
+else{fill("M232 44 Q300 22 368 44 Q372 60 362 66 Q300 84 238 66 Q228 60 232 44 Z",b);line("M236 60 Q300 78 364 60",a,2.5);line("M238 66 Q300 84 362 66",dk("38"),1.5)}
+if(S.kit=="set"){g.save();g.clip(shorts);if(d!="solid")mirror(()=>{fill("M408 628 C426 720 448 830 462 945 L432 950 C426 830 410 720 390 635 Z",b)});
+mirror(()=>{soft(170,800,24,170,.16,dk("55"));soft(245,790,30,140,.06,lt("20"));soft(272,760,60,12,-1,dk("30"));soft(215,700,70,9,.6,dk("22"))});
+soft(300,800,16,80,0,dk("66"));fabric();fill("M180 622 Q300 645 420 622 L424 660 Q300 682 176 660 Z",dk("24"));line("M178 658 Q300 680 422 658",dk("45"),1.5);
+mirror(()=>line("M140 924 Q204 947 280 939",b,7));line("M300 672 L300 790",dk("55"),2);if(!back)mirror(()=>line("M306 662 Q318 700 312 728",b,3));
+if($("bnum").value){const[x,y]=POS.snum,X=back?600-x:x;label($("bnum").value,X,y,54,80);BOX.snum=[X-34,y-46,68,56]}g.restore();g.strokeStyle=dk("38");g.lineWidth=1.2;g.stroke(shorts)}
+g.setTransform(1,0,0,1,0,0);cursor()}
+function crop(){const h=S.kit=="set"?1500:900;if(cv.height!=h)cv.height=h}
+function fx(n){cv.classList.remove("flip","pop");void cv.offsetWidth;cv.classList.add(n)}
+function turn(v){if(back!=v){back=v;fx("flip")}document.querySelectorAll("[data-rot]").forEach(b=>b.classList.toggle("on",+b.dataset.rot==v));paint()}
+const sel=id=>T($(id).querySelector(".on").dataset.label);
+const order=()=>[T("Сәлеметсіз бе! Biali Sport, форма тапсырысы:"),
+`${T("Жиынтық")}: ${T(S.kit=="set"?"футболка + шорты":"тек футболка")}`,
+`${T("Дизайн")}: ${T(DES[S.des])}`,
+`${T("Жағасы")}: ${T(S.neck=="polo"?"жағалы":"жағасыз")}`,
+`${T("Түстері")}: ${T(S.c1)} / ${T(S.c2)}${S.des=="custom"&&S.num=="3"?" / "+T(S.c4):""}${S.kit=="set"?", "+T("шорты")+": "+T(S.c3):""}`,
+...(S.des=="custom"?[`${T("Өрнек")}: ${sel("pat")}, ${T("жолақ саны")} ${$("scount").value}, ${T("ені")} ${$("swidth").value}`]:[]),
+`${T("Өлшемі")}: ${$("tsize").value}, ${T("саны")}: ${$("tqty").value}`,
+`${T("Алды")}: ${$("ftext").value||"—"}`,
+`${T("Арты")}: ${$("bname").value||"—"} ${$("bnum").value}`,
+`${T("Жазу түсі")}: ${T(S.tc)}`,
+`${T("Логотип")}: ${img?T("бар")+" ("+sel("place")+"), "+T("файлын қоса жіберемін"):T("жоқ")}`].join("\n");
+function upd(){crop();paint();if(WHATSAPP)$("swa").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(order())}`}
+document.querySelectorAll("[data-rot]").forEach(b=>b.onclick=()=>turn(+b.dataset.rot));
+$("des").innerHTML=Object.entries(DES).map(([k,n])=>`<button data-v="${k}" class="${k==S.des?"on":""}">${n}</button>`).join("");
+for(const id of["c1","c2","c3","c4","tc"])$(id).innerHTML=Object.entries(COL).map(([n,c])=>`<button data-v="${n}" aria-label="${n}" class="${n==S[id]?"on":""}" style="background:${c}"></button>`).join("")+`<label title="Өз түсіңіз" style="width:36px;height:36px;border-radius:50%;overflow:hidden;position:relative;background:conic-gradient(red,yellow,lime,cyan,blue,magenta,red)"><input type="color" data-pick="${id}" aria-label="Өз түсіңізді таңдау" style="opacity:0;position:absolute;inset:0;width:100%;height:100%"></label>`;
+document.querySelectorAll("[data-pick]").forEach(i=>i.oninput=()=>{const id=i.dataset.pick,v=i.value;COL[v]=v;S[id]=v;[...$(id).children].forEach(b=>b.classList.remove("on"));i.parentNode.style.background=v;upd()});
+const mark=(box,btn)=>[...box.children].forEach(b=>b.classList.toggle("on",b==btn));
+for(const id of["kit","neck","des","c1","c2","c3","c4","tc","place","num","pat"])$(id).onclick=e=>{const v=e.target.dataset.v;if(!v)return;mark($(id),e.target);S[id]=v;fx("pop");$("own").hidden=S.des!="custom";$("third").hidden=S.des!="custom"||S.num!="3";
+if(id=="kit"){$("shbox").hidden=v!="set"}if(id=="place"){POS.logo=[{right:360,mid:300,left:240}[v],v=="mid"?270:185];act="logo"}if(id=="place"||id=="neck")turn(0);upd()};
+$("nav").onclick=e=>{const v=e.target.dataset.v;if(!v)return;mark($("nav"),e.target);document.querySelectorAll(".pane").forEach((p,i)=>p.hidden=i!=v)};
+for(const id of["scount","swidth","lsize","ftext","bname","bnum","tsize","tqty"])$(id).oninput=()=>{if(id=="ftext"||id=="lsize")turn(0);if(id=="bname"||id=="bnum")turn(1);upd()};
+$("logo").onchange=e=>{const f=e.target.files[0];if(!f)return;const i=new Image();i.onload=()=>{img=i;act="logo";turn(0);upd()};i.onerror=()=>alertMsg("Бұл файл ашылмады. PNG немесе JPG таңдаңыз.");i.src=URL.createObjectURL(f)};
+const pt=e=>{const r=cv.getBoundingClientRect(),k=Math.min(r.width/cv.width,r.height/cv.height);return[(e.clientX-r.left-(r.width-cv.width*k)/2)/k/1.5,(e.clientY-r.top-(r.height-cv.height*k)/2)/k/1.5]};
+const hit=([x,y])=>Object.keys(BOX).reverse().find(k=>{const[a,b,w,h]=BOX[k];return x>=a-12&&x<=a+w+12&&y>=b-12&&y<=b+h+12});
+const inside=(k,x,y)=>{g.setTransform(1,0,0,1,0,0);return g.isPointInPath(k=="snum"?shorts:shirt,x,y)};
+const move=(k,x,y)=>{const X=k=="snum"&&back?600-x:x;if(!inside(k,x,y))return;POS[k]=[X,y];paint();upd()};
+let drag=null,down=null;
+cv.style.touchAction="pan-y";cv.style.cursor="crosshair";
+cv.addEventListener("touchstart",e=>{if(hit(pt(e.touches[0])))e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const p=pt(e),k=hit(p);down=[e.clientX,e.clientY];if(!k)return;act=k;const[a,b]=POS[k],X=k=="snum"&&back?600-a:a;drag={k,dx:X-p[0],dy:b-p[1]};cv.setPointerCapture(e.pointerId);paint()};
+cv.onpointermove=e=>{if(!drag)return;const[x,y]=pt(e);move(drag.k,x+drag.dx,y+drag.dy)};
+cv.onpointerup=e=>{if(!drag&&act&&BOX[act]&&down&&Math.hypot(e.clientX-down[0],e.clientY-down[1])<8){const[x,y]=pt(e),h=BOX[act][3];move(act,x,act=="logo"?y:y+h*.32)}drag=down=null};
+cv.onpointercancel=()=>drag=down=null;
+for(const id of["ftext","bname","bnum"])$(id).onfocus=()=>{act=id;turn(id=="ftext"?0:1)};
+$("done").onclick=()=>{act=null;paint()};
+$("reset").onclick=()=>{for(const k in HOME)POS[k]=[...HOME[k]];$("place").querySelector(".on").click()};
+function alertMsg(t){$("smsg").textContent=t;$("logo").setCustomValidity(t);$("logo").reportValidity();$("logo").setCustomValidity("")}
+$("swa").onclick=()=>{if(!WHATSAPP)$("smsg").textContent="Дүкен нөмірі әлі қосылмаған. Әзірге мәтінді көшіріңіз."};
+$("scopy").onclick=()=>navigator.clipboard.writeText(order()).then(()=>$("smsg").textContent="Көшірілді ✓").catch(()=>$("smsg").textContent=order());
+$("shot").onclick=()=>{ui=false;const out=document.createElement("canvas"),o=out.getContext("2d"),w=cv.width,h=cv.height,keep=back;out.width=w*2;out.height=h;o.fillStyle="#fff";o.fillRect(0,0,w*2,h);
+[0,1].forEach(v=>{back=v;paint();o.drawImage(cv,v*w,0)});back=keep;ui=true;paint();
+$("snap").src=out.toDataURL("image/png");$("snap").hidden=false;$("smsg").textContent="Суретті сақтау үшін басып тұрыңыз."};
+upd()}
+studio();
+
+for(const b of document.querySelectorAll("[data-open]"))b.onclick=()=>$(b.dataset.open).showModal();
+for(const b of document.querySelectorAll("[data-close]"))b.onclick=()=>b.closest("dialog").close();
+const job=()=>`${T("Сәлеметсіз бе! Biali Sport, жұмысқа өтініш:")}\n${T("Аты")}: ${$("jname").value}\nТелефон: ${$("jphone").value}\n${T("Лауазым")}: ${T($("jrole").value)}\n${T("Тәжірибе")}: ${$("jexp").value||"—"}`;
+const ready=()=>{const ok=$("jname").value.trim()&&$("jphone").value.trim();$("jmsg").textContent=ok?"":T("Атыңыз бен телефоныңызды жазыңыз.");return ok};
+$("jwa").onclick=e=>{if(!ready()){e.preventDefault();return}if(WHATSAPP)$("jwa").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(job())}`;else $("jmsg").textContent=T("Дүкен нөмірі әлі қосылмаған. Әзірге мәтінді көшіріңіз.")};
+$("jcopy").onclick=()=>{if(ready())navigator.clipboard.writeText(job()).then(()=>$("jmsg").textContent=T("Көшірілді ✓")).catch(()=>$("jmsg").textContent=job())};
+const ORIG=new WeakMap(),ATT=["placeholder","aria-label","title","alt"];
+function one(n){if(n.nodeType==3){const v=n.nodeValue;let o=ORIG.get(n);if(!o||v!==o.out)o={src:v};const k=o.src.trim(),out=k&&LANG=="ru"&&RU[k]?o.src.replace(k,RU[k]):o.src;o.out=out;ORIG.set(n,o);if(v!==out)n.nodeValue=out}
+else if(n.nodeType==1&&!/^(SCRIPT|STYLE)$/.test(n.tagName)){let m=ORIG.get(n);if(!m)ORIG.set(n,m={});for(const a of ATT){const v=n.getAttribute(a);if(v===null)continue;if(!m[a]||v!==m[a].out)m[a]={src:v};const out=T(m[a].src);m[a].out=out;if(v!==out)n.setAttribute(a,out)}n.childNodes.forEach(one)}}
+function apply(){document.documentElement.lang=LANG;document.title=T("Biali Sport — онлайн дүкен");$("lang").textContent=LANG=="ru"?"Қаз":"Рус";one(document.body)}
+new MutationObserver(l=>l.forEach(m=>m.type=="childList"?m.addedNodes.forEach(one):one(m.target))).observe(document.body,{childList:true,subtree:true,characterData:true});
+$("lang").onclick=()=>{LANG=LANG=="ru"?"kk":"ru";try{localStorage.setItem("biali-lang",LANG)}catch(e){}apply();link();if($("swa").hasAttribute("href"))$("ftext").dispatchEvent(new Event("input"))};
+apply();
+</script></body></html>
